@@ -1,0 +1,91 @@
+body {
+    padding:0;
+    margin:0;
+    background: #ffffff;
+}
+
+#framebgtop {
+    background: url("../images/topbgy.gif") top center repeat-x;
+    padding:0;
+    margin:0;
+}
+
+#framebgbottom {
+    background: url("../images/bgbottom.gif") bottom center repeat-x;
+    padding:0;
+    margin:0;
+}
+
+#frame {
+    width:1100px;
+    padding:0;
+    margin:auto;
+}
+
+#header {
+    position:relative;
+    width:1100px;
+    height:129px;
+    padding:0;
+    margin:0;
+}
+
+#navigation {
+    float:left;
+    padding:0;
+    margin:0;
+}
+
+#navigation ul {
+    list-style-type: none;
+    padding:0 0 0 213px;
+    margin:0;
+}
+
+#navigation ul li {
+    float:left;
+    padding:0 19px 0 0;
+    height:57px;
+}
+
+#country-selector {
+    float:left;
+    height:57px;
+    padding:0;
+    margin:0 0 0 47px;
+}
+
+#country-selector ul {
+    list-style-type:none;
+    padding:0;
+    margin:0;
+}
+
+#country-selector ul li {
+    float: left;
+    width:24px;
+    height:24px;
+    padding:0;
+    margin:0 3px 0 0;
+}
+
+#selected-country {
+    height:34px;
+    background: url("../images/countrytab-bg.gif") bottom center repeat-x;
+    padding:10px 0 0 213px ;
+    margin:28px 0 0 0;
+}
+
+#hc-logo {
+    position:absolute;
+    top:0;
+    left:20px;
+    z-index;9;
+}
+
+.clearer {
+    clear:both;
+    height:0;
+    display: block;
+    overflow:hidden;
+}
