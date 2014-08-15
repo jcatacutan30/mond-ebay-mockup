@@ -5,8 +5,10 @@
     <title></title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/angular.min.js"></script>
+    <script src="js/app.js"></script>
 </head>
-<body>
+<body ng-app="ebayMockupApp" ng-controller="ebayMockupAppCtrl">
 
 <div id="framebgtop">
 <div id="framebgbottom">
@@ -28,18 +30,11 @@
             <div id="country-selector">
                 <img src="images/select-country.gif" width="213" height="26" /><br />
                 <ul>
-                    <li><img src="images/flag-uk-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-us-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-au-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-de-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-os-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-be-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-fr-over.gif" width="24" height="24" /></li>
-                    <li><img src="images/flag-it-over.gif" width="24" height="24" /></li>
+                    <li ng-repeat="country in countries"><img ng-click="selectCountry(country)" ng-src="{{currentCountry == country && 'images/flag-'+country+'.gif' || 'images/flag-'+country+'-over.gif'}}" width="24" height="24" /></li>
                 </ul>
             </div>
             <div class="clearer"></div>
-            <div id="selected-country"><img src="images/ctry-usa.gif" width="212" height="28" /></div>
+            <div id="selected-country"><img ng-src="{{currentCountryImage}}" width="212" height="28" /></div>
         </div>
         <div class="clearer"></div>
         <img src="images/temp-main-img.jpg" width="1100" height="2377" />

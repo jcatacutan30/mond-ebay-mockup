@@ -47,7 +47,6 @@ body {
     padding:0 19px 0 0;
     height:57px;
 }
-
 #country-selector {
     float:left;
     height:57px;
@@ -67,6 +66,7 @@ body {
     height:24px;
     padding:0;
     margin:0 3px 0 0;
+    cursor: pointer;
 }
 
 #selected-country {
